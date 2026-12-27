@@ -23,7 +23,7 @@ Web-tier AWS security group molecule: one security group with HTTP (80) and HTTP
 
 ```hcl
 module "web_sg" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-security-group-web-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-security-group-web-aws.git?ref=v1.2.2"
 
   namespace = "eg"
   stage     = "prod"
